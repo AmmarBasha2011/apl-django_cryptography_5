@@ -1,20 +1,20 @@
 {
-  "name": "django_cryptography_5",
-  "package": "django-cryptography-5",
-  "version": "1.0.0",
-  "title": "مكتبة django_cryptography_5 — مكتبة django_cryptography للغة APL للغة APL",
-  "description": "مكتبة django_cryptography للغة APL. كلمات عربية للغة APL تلف حزمة django_cryptography.",
-  "entry": "django_cryptography_5_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "django-cryptography-5"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "django_cryptography_5"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-django_cryptography_5"
+ "name": "django_cryptography_5",
+ "package": "django-cryptography-5",
+ "version": "1.0.0",
+ "title": "مكتبة django_cryptography_5 للغة APL",
+ "description": "مكتبة django_cryptography للغة APL. كلمات عربية للغة APL تلف حزمة django_cryptography.",
+ "entry": "django_cryptography_5_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "django-cryptography-5"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "django_cryptography_5"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-django_cryptography_5"
 }
